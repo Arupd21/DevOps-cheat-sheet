@@ -1,0 +1,16 @@
+# Basic Navigation & File Operations
+
+| Action                          | Command Example          |
+|---------------------------------|---------------------------|
+| Current directory               | `pwd`                     |
+| List files (detailed)           | `ls -l` / `ls -la`        |
+| Change directory                | `cd /path/to/dir`         |
+| Go to home directory            | `cd` or `cd ~`            |
+| Go up one directory             | `cd ..`                   |
+| Make directory                  | `mkdir mydir`             |
+| Remove empty directory          | `rmdir mydir`             |
+| Create empty file               | `touch file.txt`          |
+| Copy file                       | `cp file1 file2`          |
+| Copy directory                  | `cp -r dir1 dir2`         |
+| Move/rename file                | `mv oldname newname`      |
+| Remove file                     | `rm file.txt`             |
